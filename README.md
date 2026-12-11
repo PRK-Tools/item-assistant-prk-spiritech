@@ -1,4 +1,4 @@
-#Item Assistant for PRK Spiritech
+# Item Assistant for PRK Spiritech
 
 Item Assistant++ for Anarchy Online Project Rubika Spiritech
 
